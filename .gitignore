@@ -1,0 +1,21 @@
+# Ignore WAV files in audios directory
+audios/*.wav
+audios/*.WAV
+
+# Keep the audios directory itself
+!audios/
+!audios/.gitkeep
+
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*~
